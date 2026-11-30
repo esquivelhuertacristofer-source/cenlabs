@@ -19,18 +19,22 @@
     "ACT-17": "ACT-17-1.0",
     "ACT-18": "ACT-18-1.0",
     "ACT-19": "ACT-19-1.1",
+    "ACT-20": "ACT-20-1.0",
     "CAP-01": "CAP-01-1.0",
     "CAP-02": "CAP-02-1.0",
     "CAP-03": "CAP-03-1.0",
     "CAP-04": "CAP-04-1.0",
     "CAP-05": "CAP-05-1.0",
     "CAP-07": "CAP-07-1.0",
+    "CAP-08": "CAP-08-1.0",
     "CAP-09": "CAP-09-1.0",
     "CAP-10": "CAP-10-1.0",
     "CAP-11": "CAP-11-1.0",
+    "CAP-12": "CAP-12-1.0",
     "CAP-13": "CAP-13-1.0",
     "CAP-14": "CAP-14-1.0",
     "CNC-01": "CNC-01-1.0",
+    "CNC-02": "CNC-02-1.0",
     "CNC-03": "CNC-03-1.0",
     "CNC-04": "CNC-04-1.0",
     "CNC-05": "CNC-05-1.0",
@@ -40,8 +44,11 @@
     "CNC-09": "CNC-09-1.0",
     "CNC-10": "CNC-10-1.0",
     "CNC-11": "CNC-11-1.0",
+    "CNC-12": "CNC-12-1.0",
     "CNC-14": "CNC-14-1.0",
+    "CNC-15": "CNC-15-1.0",
     "CNC-16": "CNC-16-1.0",
+    "CNC-17": "CNC-17-1.0",
     "CNC-18": "CNC-18-1.0",
     "CTL-01": "CTL-01-1.0",
     "CTL-02": "CTL-02-1.0",
@@ -50,10 +57,12 @@
     "CTL-06": "CTL-06-1.0",
     "CTL-07": "CTL-07-1.0",
     "CTL-08": "CTL-08-1.0",
+    "CTL-09": "CTL-09-1.0",
     "CTL-10": "CTL-10-1.0",
     "CTL-11": "CTL-11-1.0",
     "CTL-12": "CTL-12-1.0",
     "CTL-13": "CTL-13-1.0",
+    "CTL-14": "CTL-14-1.0",
     "CTL-15": "CTL-15-1.0",
     "CTL-16": "CTL-16-1.0",
     "CTL-17": "CTL-17-1.0",
@@ -97,8 +106,10 @@
     "ERP-12": "ERP-12-1.0",
     "ERP-13": "ERP-13-1.0",
     "ERP-14": "ERP-14-1.0",
+    "ERP-15": "ERP-15-1.0",
     "ERP-16": "ERP-16-1.0",
     "ERP-17": "ERP-17-1.0",
+    "ERP-18": "ERP-18-1.0",
     "ING-01": "ING-01-1.0",
     "ING-03": "ING-03-1.0",
     "ING-04": "ING-04-1.0",
@@ -117,6 +128,8 @@
     "ING-17": "ING-17-1.0",
     "ING-18": "ING-18-1.1",
     "MAN-01": "MAN-01-1.0",
+    "MAN-02": "MAN-02-1.0",
+    "MAN-03": "MAN-03-1.0",
     "MAN-04": "MAN-04-1.0",
     "MAN-05": "MAN-05-1.0",
     "MAN-06": "MAN-06-1.0",
@@ -125,14 +138,19 @@
     "MAN-09": "MAN-09-1.0",
     "MAN-10": "MAN-10-1.0",
     "MAN-11": "MAN-11-1.0",
+    "MAN-12": "MAN-12-1.0",
     "MAN-13": "MAN-13-1.0",
     "MAN-14": "MAN-14-1.0",
     "MAN-15": "MAN-15-1.0",
     "MAN-16": "MAN-16-1.0",
+    "MAN-17": "MAN-17-1.0",
     "MAN-18": "MAN-18-1.0",
     "PLC-01": "PLC-01-1.0",
     "PLC-02": "PLC-02-1.0",
     "PLC-03": "PLC-03-1.0",
+    "PLC-04": "PLC-04-1.0",
+    "PLC-06": "PLC-06-1.0",
+    "PLC-07": "PLC-07-1.0",
     "PLC-08": "PLC-08-1.0",
     "PLC-09": "PLC-09-1.0",
     "PLC-10": "PLC-10-1.0",
@@ -141,20 +159,27 @@
     "PLC-13": "PLC-13-1.0",
     "PLC-14": "PLC-14-1.0",
     "PLC-15": "PLC-15-1.0",
+    "PLC-16": "PLC-16-1.0",
     "PLC-17": "PLC-17-1.0",
     "PLC-18": "PLC-18-1.0",
     "PLC-19": "PLC-19-1.0",
     "PLC-20": "PLC-20-1.0",
     "PRO-01": "PRO-01-1.0",
+    "PRO-02": "PRO-02-1.0",
     "PRO-03": "PRO-03-1.0",
+    "PRO-04": "PRO-04-1.0",
+    "PRO-05": "PRO-05-1.0",
     "PRO-06": "PRO-06-1.0",
     "PRO-07": "PRO-07-1.0",
     "PRO-08": "PRO-08-1.0",
     "PRO-09": "PRO-09-1.0",
     "PRO-10": "PRO-10-1.0",
+    "PRO-11": "PRO-11-1.0",
     "PRO-12": "PRO-12-1.0",
     "PRO-13": "PRO-13-1.0",
     "PRO-14": "PRO-14-1.0",
+    "PRO-15": "PRO-15-1.0",
+    "PRO-16": "PRO-16-1.0",
     "PRO-17": "PRO-17-1.0",
     "PRO-18": "PRO-18-1.0",
     "SEM-02": "SEM-02-1.0",
@@ -170,6 +195,7 @@
     "SEM-12": "SEM-12-1.0",
     "SEM-13": "SEM-13-1.0",
     "SEM-14": "SEM-14-1.0",
+    "SEM-15": "SEM-15-1.0",
     "SEM-16": "SEM-16-1.0",
     "SEM-17": "SEM-17-1.0",
     "SEM-18": "SEM-18-1.0",
@@ -249,6 +275,10 @@
       "version": "ACT-19-1.1",
       "comprobaciones": 339
     },
+    "ACT-20": {
+      "version": "ACT-20-1.0",
+      "comprobaciones": 257
+    },
     "CAP-01": {
       "version": "CAP-01-1.0",
       "comprobaciones": 298
@@ -273,6 +303,10 @@
       "version": "CAP-07-1.0",
       "comprobaciones": 269
     },
+    "CAP-08": {
+      "version": "CAP-08-1.0",
+      "comprobaciones": 228
+    },
     "CAP-09": {
       "version": "CAP-09-1.0",
       "comprobaciones": 287
@@ -285,6 +319,10 @@
       "version": "CAP-11-1.0",
       "comprobaciones": 282
     },
+    "CAP-12": {
+      "version": "CAP-12-1.0",
+      "comprobaciones": 237
+    },
     "CAP-13": {
       "version": "CAP-13-1.0",
       "comprobaciones": 275
@@ -296,6 +334,10 @@
     "CNC-01": {
       "version": "CNC-01-1.0",
       "comprobaciones": 265
+    },
+    "CNC-02": {
+      "version": "CNC-02-1.0",
+      "comprobaciones": 264
     },
     "CNC-03": {
       "version": "CNC-03-1.0",
@@ -333,13 +375,25 @@
       "version": "CNC-11-1.0",
       "comprobaciones": 251
     },
+    "CNC-12": {
+      "version": "CNC-12-1.0",
+      "comprobaciones": 207
+    },
     "CNC-14": {
       "version": "CNC-14-1.0",
       "comprobaciones": 254
     },
+    "CNC-15": {
+      "version": "CNC-15-1.0",
+      "comprobaciones": 237
+    },
     "CNC-16": {
       "version": "CNC-16-1.0",
       "comprobaciones": 261
+    },
+    "CNC-17": {
+      "version": "CNC-17-1.0",
+      "comprobaciones": 233
     },
     "CNC-18": {
       "version": "CNC-18-1.0",
@@ -373,6 +427,10 @@
       "version": "CTL-08-1.0",
       "comprobaciones": 264
     },
+    "CTL-09": {
+      "version": "CTL-09-1.0",
+      "comprobaciones": 250
+    },
     "CTL-10": {
       "version": "CTL-10-1.0",
       "comprobaciones": 254
@@ -388,6 +446,10 @@
     "CTL-13": {
       "version": "CTL-13-1.0",
       "comprobaciones": 257
+    },
+    "CTL-14": {
+      "version": "CTL-14-1.0",
+      "comprobaciones": 251
     },
     "CTL-15": {
       "version": "CTL-15-1.0",
@@ -557,6 +619,10 @@
       "version": "ERP-14-1.0",
       "comprobaciones": 340
     },
+    "ERP-15": {
+      "version": "ERP-15-1.0",
+      "comprobaciones": 319
+    },
     "ERP-16": {
       "version": "ERP-16-1.0",
       "comprobaciones": 324
@@ -564,6 +630,10 @@
     "ERP-17": {
       "version": "ERP-17-1.0",
       "comprobaciones": 249
+    },
+    "ERP-18": {
+      "version": "ERP-18-1.0",
+      "comprobaciones": 330
     },
     "ING-01": {
       "version": "ING-01-1.0",
@@ -637,6 +707,14 @@
       "version": "MAN-01-1.0",
       "comprobaciones": 282
     },
+    "MAN-02": {
+      "version": "MAN-02-1.0",
+      "comprobaciones": 295
+    },
+    "MAN-03": {
+      "version": "MAN-03-1.0",
+      "comprobaciones": 348
+    },
     "MAN-04": {
       "version": "MAN-04-1.0",
       "comprobaciones": 298
@@ -669,6 +747,10 @@
       "version": "MAN-11-1.0",
       "comprobaciones": 302
     },
+    "MAN-12": {
+      "version": "MAN-12-1.0",
+      "comprobaciones": 277
+    },
     "MAN-13": {
       "version": "MAN-13-1.0",
       "comprobaciones": 295
@@ -685,6 +767,10 @@
       "version": "MAN-16-1.0",
       "comprobaciones": 307
     },
+    "MAN-17": {
+      "version": "MAN-17-1.0",
+      "comprobaciones": 309
+    },
     "MAN-18": {
       "version": "MAN-18-1.0",
       "comprobaciones": 295
@@ -700,6 +786,18 @@
     "PLC-03": {
       "version": "PLC-03-1.0",
       "comprobaciones": 302
+    },
+    "PLC-04": {
+      "version": "PLC-04-1.0",
+      "comprobaciones": 286
+    },
+    "PLC-06": {
+      "version": "PLC-06-1.0",
+      "comprobaciones": 287
+    },
+    "PLC-07": {
+      "version": "PLC-07-1.0",
+      "comprobaciones": 284
     },
     "PLC-08": {
       "version": "PLC-08-1.0",
@@ -733,6 +831,10 @@
       "version": "PLC-15-1.0",
       "comprobaciones": 309
     },
+    "PLC-16": {
+      "version": "PLC-16-1.0",
+      "comprobaciones": 300
+    },
     "PLC-17": {
       "version": "PLC-17-1.0",
       "comprobaciones": 298
@@ -753,9 +855,21 @@
       "version": "PRO-01-1.0",
       "comprobaciones": 308
     },
+    "PRO-02": {
+      "version": "PRO-02-1.0",
+      "comprobaciones": 321
+    },
     "PRO-03": {
       "version": "PRO-03-1.0",
       "comprobaciones": 318
+    },
+    "PRO-04": {
+      "version": "PRO-04-1.0",
+      "comprobaciones": 318
+    },
+    "PRO-05": {
+      "version": "PRO-05-1.0",
+      "comprobaciones": 297
     },
     "PRO-06": {
       "version": "PRO-06-1.0",
@@ -777,6 +891,10 @@
       "version": "PRO-10-1.0",
       "comprobaciones": 313
     },
+    "PRO-11": {
+      "version": "PRO-11-1.0",
+      "comprobaciones": 322
+    },
     "PRO-12": {
       "version": "PRO-12-1.0",
       "comprobaciones": 323
@@ -788,6 +906,14 @@
     "PRO-14": {
       "version": "PRO-14-1.0",
       "comprobaciones": 315
+    },
+    "PRO-15": {
+      "version": "PRO-15-1.0",
+      "comprobaciones": 335
+    },
+    "PRO-16": {
+      "version": "PRO-16-1.0",
+      "comprobaciones": 310
     },
     "PRO-17": {
       "version": "PRO-17-1.0",
@@ -848,6 +974,10 @@
     "SEM-14": {
       "version": "SEM-14-1.0",
       "comprobaciones": 288
+    },
+    "SEM-15": {
+      "version": "SEM-15-1.0",
+      "comprobaciones": 282
     },
     "SEM-16": {
       "version": "SEM-16-1.0",
@@ -1015,6 +1145,14 @@
       "sha256": "2aad711851eef6ec67718ba6cf145f9fde98fb1a827617fe0a6fd81fd3084670",
       "bytes": 440
     },
+    "ACT-20/app.js": {
+      "sha256": "a7402e5eff2b7c972f7773806e9f0ac65cfc46fd8cac0026349d859636b6116d",
+      "bytes": 2378801
+    },
+    "ACT-20/index.html": {
+      "sha256": "80a8facaefcfe514841b0caf6d3c1b4d250f6255e16f398793285ff1fce3cd92",
+      "bytes": 481
+    },
     "CAP-01/app.js": {
       "sha256": "86f9540e12f76f6b6418ff05ab7bfba6aad662759fe7144290f2b49050bf026f",
       "bytes": 2295005
@@ -1063,6 +1201,14 @@
       "sha256": "391163ad241140a47ff34321ec88e62c3ca143219a557c52415001e6f668e213",
       "bytes": 437
     },
+    "CAP-08/app.js": {
+      "sha256": "7fb045d13d851bd801bb861a4946ea70ae3c560e83a52468d957ee4cda76ff6b",
+      "bytes": 2156675
+    },
+    "CAP-08/index.html": {
+      "sha256": "cec931f2b7193405e6c264c999ff80efb794750ad65a98d8a5745d73ee52e26e",
+      "bytes": 949
+    },
     "CAP-09/app.js": {
       "sha256": "d625baa44b137ab9a1ab851eb13ad31e87dde91809f690924d16ef41bb8018d8",
       "bytes": 2442526
@@ -1087,6 +1233,14 @@
       "sha256": "4aee403f1bae8a824a96463975d611cee060d372d0a8d55a178de839f2ed7d9b",
       "bytes": 437
     },
+    "CAP-12/app.js": {
+      "sha256": "4f77c915dcfe9ba9ba3e87cf32ddf019c6fa50b455a01234e380e048e72c5661",
+      "bytes": 2160396
+    },
+    "CAP-12/index.html": {
+      "sha256": "8aec939b5e11bb5b0317fc90bdcca62435cc3f438abbe3f2187160ea3c130edd",
+      "bytes": 478
+    },
     "CAP-13/app.js": {
       "sha256": "781c0f364691dc01f5f7d47c489b853c7dd2fbc843f749e9b9afa0cc4bfed312",
       "bytes": 2287045
@@ -1110,6 +1264,14 @@
     "CNC-01/index.html": {
       "sha256": "db303fa2f76533b0d465fea6193aed735f9dfb76eb6b94b8806767e77dfc83ec",
       "bytes": 444
+    },
+    "CNC-02/app.js": {
+      "sha256": "7e872c165d82a8eed02ce1fe882d6c420d76aff99004b118a4287312067142e8",
+      "bytes": 2328146
+    },
+    "CNC-02/index.html": {
+      "sha256": "7275b538593a3f14d7c9bf9d3d976d51bb1e8cad3e4d2cf10c66287969226fe8",
+      "bytes": 427
     },
     "CNC-03/app.js": {
       "sha256": "c51a8e0b76667aff9ebb8f7c6ef3fc483fbbb102e8684985644d35155b763ce4",
@@ -1183,6 +1345,14 @@
       "sha256": "c579741674e6077879528cf148bc390f1fc8249a607a798392c8f1b3174c9e8e",
       "bytes": 448
     },
+    "CNC-12/app.js": {
+      "sha256": "489476a4654e6144a859aaf3441caedfbcffc32e4dc6fd785349cd56656a418e",
+      "bytes": 2167705
+    },
+    "CNC-12/index.html": {
+      "sha256": "5120198ab3e4ad2c2d3972dc8206c9defc59212f1c1496d3f3dcbd011aeabe67",
+      "bytes": 360
+    },
     "CNC-14/app.js": {
       "sha256": "03872228e8ec58c9b24b0d6a329f840b517d05fa2f05fa163355160e78aa8a82",
       "bytes": 2379047
@@ -1191,6 +1361,14 @@
       "sha256": "8f33092e405a4131815ee4a59c803a0936a9c19b26758355e47ecab7032e813d",
       "bytes": 433
     },
+    "CNC-15/app.js": {
+      "sha256": "cb08d50ea61899a739d02d68347dceebfbc94cbffbfa83acdc1f7c87016546e3",
+      "bytes": 2176327
+    },
+    "CNC-15/index.html": {
+      "sha256": "a3dcb52817dc2b5f8a4cd1c3fc3bc873eb3c3949012ae203aead3546d57b1827",
+      "bytes": 435
+    },
     "CNC-16/app.js": {
       "sha256": "895bf973d07dab7465194e197da88f0408331378b964336964cecafa63ebe1b6",
       "bytes": 2264467
@@ -1198,6 +1376,14 @@
     "CNC-16/index.html": {
       "sha256": "7cb6c3a2bf7615967882fae4d2f0d1aeac73656babd1399876e60f0cc59f0aea",
       "bytes": 430
+    },
+    "CNC-17/app.js": {
+      "sha256": "aa0da5a99dff0df97dd18ad450240d73e1a5c83921071f76987bd6f0395d2488",
+      "bytes": 2178177
+    },
+    "CNC-17/index.html": {
+      "sha256": "b24775205c475b459e26e9cf5e3e574d0b8de887fddaa428457a9144e78aafa5",
+      "bytes": 440
     },
     "CNC-18/app.js": {
       "sha256": "854ee24b7c0a1dfd9f2c3146acb5787ef04673d26f4f4dffc8d401613291a532",
@@ -1263,6 +1449,14 @@
       "sha256": "246a91f11c68b64d12e3442d64d9e8bbed6ad7399280397c41895ef6010bc238",
       "bytes": 411
     },
+    "CTL-09/app.js": {
+      "sha256": "f8e7f15259577ff8f0ed47a1ea56fe19e5636bbba1b8c038ccb4e8f6a6da1db6",
+      "bytes": 2414453
+    },
+    "CTL-09/index.html": {
+      "sha256": "d3bbc731f1a18aeda554a2636ba2392cfbdaaa526f6454e9fb69ef7ce9ec3c0e",
+      "bytes": 426
+    },
     "CTL-10/app.js": {
       "sha256": "3a75bd0978d88510aaf61489db2877502175cc69973487ed48d6fd2fbf403439",
       "bytes": 2403628
@@ -1294,6 +1488,14 @@
     "CTL-13/index.html": {
       "sha256": "3ef9985ea7d6372f48f5c1d8c674f2e407b0fbe0c80093b03e7d68e545a8598a",
       "bytes": 404
+    },
+    "CTL-14/app.js": {
+      "sha256": "ee3f62122bb617771366a2ffc07b0ac2828fa22c3590cb8d2719031703c61685",
+      "bytes": 2376563
+    },
+    "CTL-14/index.html": {
+      "sha256": "f66418049fc242f6898d4179c63a9e777c547dbad44bcda951f0bd7bdba9923b",
+      "bytes": 415
     },
     "CTL-15/app.js": {
       "sha256": "a9dde47346877b611a7be5261d69ab6067cad1ee6517adbc21622b1075206bf8",
@@ -2091,6 +2293,14 @@
       "sha256": "63e1e1ded62f85d882a60838c3659de2691267b19775525717cf8076c52c5093",
       "bytes": 446
     },
+    "ERP-15/app.js": {
+      "sha256": "64010c481e6f3cebd344b8664225c56b797cbc8e0c72fa858dfe4866a3e7e536",
+      "bytes": 2233732
+    },
+    "ERP-15/index.html": {
+      "sha256": "c00f7c99836be99a7bc2bf99dadef8f2e1bb46c1ea14880e84e2d488fe5cdeb1",
+      "bytes": 452
+    },
     "ERP-16/app.js": {
       "sha256": "d77cbf98cb5136e968a40fa5fe90e7ab0229bcf9085e41138c153bd8d8b8e8f1",
       "bytes": 2246316
@@ -2106,6 +2316,14 @@
     "ERP-17/index.html": {
       "sha256": "c81447a64d3c64e84d2166ff83606fee9598c57717dea5b42be3b497e220e431",
       "bytes": 433
+    },
+    "ERP-18/app.js": {
+      "sha256": "8f83df1f1c13f7fba1465931b8898efd75a42dfbc14c83d79465719964133bf6",
+      "bytes": 2241182
+    },
+    "ERP-18/index.html": {
+      "sha256": "08413afdb389505ad8e2989d473ef56634400f4279c3e7af39dac6f7cbe8ef3c",
+      "bytes": 418
     },
     "ING-01/app.js": {
       "sha256": "0daf941e54bf6d12f782aed68e9561dc6d4263bc26cc9cde58a10d469598dcf5",
@@ -2251,6 +2469,22 @@
       "sha256": "be55224a651b69eac3aff2184d55e8eb10dc396c10de57ea619cc789036b94c7",
       "bytes": 430
     },
+    "MAN-02/app.js": {
+      "sha256": "682cf39d8e659364b48493bbad10a7974ab172e817ad090f6009eb01e2d7c362",
+      "bytes": 2246654
+    },
+    "MAN-02/index.html": {
+      "sha256": "8b5cb9bd71da296c6fa078c48d2f5468a9713f036807a6b59be3adeeb53d961a",
+      "bytes": 416
+    },
+    "MAN-03/app.js": {
+      "sha256": "75bab54239985d808d208e6796c4dc901d7732f884194fe7cfc5ab84bc672e2f",
+      "bytes": 2253371
+    },
+    "MAN-03/index.html": {
+      "sha256": "a0918b17cf35d840eeea10f5949a5363f3b1cb7abcce833ed31fa8541415c3bb",
+      "bytes": 440
+    },
     "MAN-04/app.js": {
       "sha256": "30194786898f982c6e3710d882f03702be276d7848ffda3ab46e7d2739d589dd",
       "bytes": 2235130
@@ -2315,6 +2549,14 @@
       "sha256": "61795e95a2993af2deb6de1a8b466b87e40ac491660c69e7a4bc8f435a1cc304",
       "bytes": 438
     },
+    "MAN-12/app.js": {
+      "sha256": "2a38376ec612a9ba65e2df2f745460f41a9570e2d8f51dd508100ee05c970b2c",
+      "bytes": 2228400
+    },
+    "MAN-12/index.html": {
+      "sha256": "970f62b2b7c09366b29c6dae1e2f6fdb4a0d2722dd9a67b2c0b3e7d191f6dd87",
+      "bytes": 429
+    },
     "MAN-13/app.js": {
       "sha256": "5fef0f90eba26de23502983567d1c35a7aba2a777eecf6fc0c64be42a6a72bc8",
       "bytes": 2237092
@@ -2347,6 +2589,14 @@
       "sha256": "1f2ef163de7dfc3c1ad9cf83363c99e5bff17268d18451da96a65bb0cc78a5dc",
       "bytes": 459
     },
+    "MAN-17/app.js": {
+      "sha256": "2efe83c621859c41c9e272e0b65834c15350ad3c7935406dba3d62edb122329d",
+      "bytes": 2237999
+    },
+    "MAN-17/index.html": {
+      "sha256": "2711077fc25a9701e15c6e12ba6e5d604bea55e3c210595da6cb5712f8b5c0cc",
+      "bytes": 446
+    },
     "MAN-18/app.js": {
       "sha256": "3407a16c8fe3c0fb7f763fef1b4c290bf71aaeb0060f994f97374964a8a5906c",
       "bytes": 2239317
@@ -2378,6 +2628,30 @@
     "PLC-03/index.html": {
       "sha256": "4f2c2f194bb0c22dc4060b22870fcaf861293a7e6b48232bf2ba5045800a741d",
       "bytes": 443
+    },
+    "PLC-04/app.js": {
+      "sha256": "9e07ee733c72b22703167e8b2fa964a1d7bcabfb36b45262e8f8dcd313c3039b",
+      "bytes": 2482881
+    },
+    "PLC-04/index.html": {
+      "sha256": "a78d4c91cf61ad3047786cbca76a5cfd5a5f7eafcbaed97e856127a26c434f09",
+      "bytes": 449
+    },
+    "PLC-06/app.js": {
+      "sha256": "15b2c2f47aa806c3fb0220de436dee0f2bde4f52ce6c401d34d289eef2292039",
+      "bytes": 2463883
+    },
+    "PLC-06/index.html": {
+      "sha256": "fa6589c4c926ddfa2f613e871e088d8bcb864212daa850f866e9cf750293f2fe",
+      "bytes": 416
+    },
+    "PLC-07/app.js": {
+      "sha256": "e9f86355d8c93dc84f035e7f441f8b8709a61351078b0521ba28e12ebc9ef2d7",
+      "bytes": 2462721
+    },
+    "PLC-07/index.html": {
+      "sha256": "860592dcc90e7c3f9d647b383bc9d8980d173af88818af16676fabe8d977c219",
+      "bytes": 439
     },
     "PLC-08/app.js": {
       "sha256": "5f401273228f05878166aa3e1c60f340b498277c678caf7e0a86753707f7150d",
@@ -2442,6 +2716,14 @@
     "PLC-15/index.html": {
       "sha256": "3b7cc716cd808cc3e61438e33c901e30251187aa38f4648d5c4bc90fee677d71",
       "bytes": 401
+    },
+    "PLC-16/app.js": {
+      "sha256": "dc08f52c2e9bb830ead7b2cd1e6f91b7582da67842ba415ced2aacc166ed5525",
+      "bytes": 2428218
+    },
+    "PLC-16/index.html": {
+      "sha256": "ad6e6883919c5127df38176850299eb89b83b0b866d5a338b1000c7abc26a618",
+      "bytes": 407
     },
     "PLC-17/app.js": {
       "sha256": "d9a3c1a2f39b962921a528048c4ce1f8ffa00ae0dcdf05cad2c640dfc57ac7cb",
@@ -2547,6 +2829,10 @@
       "sha256": "a2b2960e8d76ec5822fa621bf727bdb1a922c91e79b4ba8ad699071053abab64",
       "bytes": 29318
     },
+    "portadas/ACT-20.webp": {
+      "sha256": "0322c250552c1ce7c5509b7fe61651d207ea6bbfffb3a394f27d78fe75a757bc",
+      "bytes": 16246
+    },
     "portadas/CAP-01.webp": {
       "sha256": "4a52e4139f156be08f9feea974955c6179cd07a2550ed50d4fe4c50a7aecf1e3",
       "bytes": 25286
@@ -2571,6 +2857,10 @@
       "sha256": "d52d5f8eac4c14ef76e013d2768e46726729bdc3338f4297e1577187fa77b8c7",
       "bytes": 24176
     },
+    "portadas/CAP-08.webp": {
+      "sha256": "7c7610c30f7f351a8b31dc233d7859aa322f51a1b9fd711a89d315751b01de6f",
+      "bytes": 8652
+    },
     "portadas/CAP-09.webp": {
       "sha256": "c4b5f2ac307511419e343eee0b7814b353d50556eb7a82ab2d72bbb631817d34",
       "bytes": 23296
@@ -2583,6 +2873,10 @@
       "sha256": "8b09195e1e6a04aea8706dab0ee651fc8b2d6e360b47b63d3a8b6802b7cfe36d",
       "bytes": 20216
     },
+    "portadas/CAP-12.webp": {
+      "sha256": "99acb27d28a4b17740f1d2100db1ebde1b12ca9688e9a6b1bc991bf78968a5fb",
+      "bytes": 12444
+    },
     "portadas/CAP-13.webp": {
       "sha256": "09a3e670ee292c7bac2c49f9d91d06efaa4a90ff924c5625111596e2442d1947",
       "bytes": 19176
@@ -2594,6 +2888,10 @@
     "portadas/CNC-01.webp": {
       "sha256": "d1ab51a5ce1958e5ee949ff1aa87c48e32717aeefbb5438d4d0edd92fd852896",
       "bytes": 17814
+    },
+    "portadas/CNC-02.webp": {
+      "sha256": "c8a8b75d14a65f0588f245f1078c3abf9c008e9a9278d1519415381e5ae61849",
+      "bytes": 14126
     },
     "portadas/CNC-03.webp": {
       "sha256": "eb28610e37d49c2fa97feeff2736bc3b84f28cc2388ab7ae8fed1d71937b569f",
@@ -2631,13 +2929,25 @@
       "sha256": "6b546949b86b60c378d2e9c4ab0360c7612c5e3be707a9902d055750894f13c7",
       "bytes": 9156
     },
+    "portadas/CNC-12.webp": {
+      "sha256": "f597af38fb1c7e6264dd1c5d131c606944b34a13092f910181628dfdc96ed12b",
+      "bytes": 10284
+    },
     "portadas/CNC-14.webp": {
       "sha256": "02216ffd9f461809003318ee9267634bbaa507dfae9c88eabf87e99d5e56fc70",
       "bytes": 18302
     },
+    "portadas/CNC-15.webp": {
+      "sha256": "6871e106f482a9f83204b42f91379b3c58fae26ba992c6f4f6d45bb23ebeb8e2",
+      "bytes": 16444
+    },
     "portadas/CNC-16.webp": {
       "sha256": "96c39dc1b1ba1218609734f5991f46d009b41c90c95fc5e0b038e3fcd2b3b6ef",
       "bytes": 8246
+    },
+    "portadas/CNC-17.webp": {
+      "sha256": "7f8eb20346f303f8fa87f1e6e954392e0462e4ae69128f0a809fb2172f67cc44",
+      "bytes": 18520
     },
     "portadas/CNC-18.webp": {
       "sha256": "127315276d884855fbafb46068ed96d1c0cdc1479ae3798ab621e0112f48ce12",
@@ -2671,6 +2981,10 @@
       "sha256": "e65eda5e4bcd41295a8a594672b3cf33206c03f52f55627cc64c53abef6644d5",
       "bytes": 20798
     },
+    "portadas/CTL-09.webp": {
+      "sha256": "05387229763741b366d397ceb05480bbb587d7eb914ff30c6730822b3bf2d0eb",
+      "bytes": 21278
+    },
     "portadas/CTL-10.webp": {
       "sha256": "296140f13804fc72dbbf9282aedb8902b03c7d989f1c4ea0c1859f620366043e",
       "bytes": 19600
@@ -2686,6 +3000,10 @@
     "portadas/CTL-13.webp": {
       "sha256": "28db7522e91c7abad539468d5640d3d3355fb887ec006f4153e3bf0733910e12",
       "bytes": 19270
+    },
+    "portadas/CTL-14.webp": {
+      "sha256": "ca76eb9f73cd857bdff3afffa7423fe9b30c7ec975871f0de864948a19881aa0",
+      "bytes": 17490
     },
     "portadas/CTL-15.webp": {
       "sha256": "af2311a82c941077080bfcc80d0b7d2fad628c4850b29162cda4b7a4307db253",
@@ -2859,6 +3177,10 @@
       "sha256": "ce4d33e120a9b4b43c7910b08313ee1513bcf7b75836891ce62c0c78b48cffb4",
       "bytes": 12722
     },
+    "portadas/ERP-15.webp": {
+      "sha256": "a82ad0a70528ead3534171193c03351bd0312847f2d94884def4c19c946518e4",
+      "bytes": 10420
+    },
     "portadas/ERP-16.webp": {
       "sha256": "c34ab09bccf0ae1ddde4a843ef2ef2cb83079271312775002f79dd43877ae83d",
       "bytes": 10760
@@ -2866,6 +3188,10 @@
     "portadas/ERP-17.webp": {
       "sha256": "d45153152a64c4c6bf28feb3fdd9778c8e6f7bb36a3921b550ffa280d2fca5dc",
       "bytes": 14658
+    },
+    "portadas/ERP-18.webp": {
+      "sha256": "611b818af9709edb12723b73c4ed6b13c240bf8c86a528bcbaf029a5f616c3c2",
+      "bytes": 8572
     },
     "portadas/ING-01.webp": {
       "sha256": "6d0a3d92feaaee3b2f9154682413096d61a57303e39a2699366ce5cbfec7e1db",
@@ -2939,6 +3265,14 @@
       "sha256": "446fb2b2c060e7075a51255e6385a8eccd963bbbf55e46dbb38391e46e481c1d",
       "bytes": 18802
     },
+    "portadas/MAN-02.webp": {
+      "sha256": "65deac653e5db7c5074bbaf0d11ad621e217ed63f34f68eeaecf0c279f6090d8",
+      "bytes": 9792
+    },
+    "portadas/MAN-03.webp": {
+      "sha256": "de25a240fbb415da3645247d5ddd57899e9984442f0df188a89e997a27d89bea",
+      "bytes": 9664
+    },
     "portadas/MAN-04.webp": {
       "sha256": "4358178c0021fb7a8640bfa9580723cc9c2e0dbcdd8918c0afaab254f2020c1d",
       "bytes": 11312
@@ -2971,6 +3305,10 @@
       "sha256": "94cfbc1fd26e82ab968b67c88d71e48e7010874a1f4bab1f8cb28c2dead03171",
       "bytes": 10748
     },
+    "portadas/MAN-12.webp": {
+      "sha256": "96cfae13921b9558526ce2e834e4cdf58b0757a1adf04cc23f1115b37ee407da",
+      "bytes": 8614
+    },
     "portadas/MAN-13.webp": {
       "sha256": "2fe05a89cf1faae897687b758a2f389b0eca8961c45c44096db97d47cc5c5e70",
       "bytes": 11414
@@ -2986,6 +3324,10 @@
     "portadas/MAN-16.webp": {
       "sha256": "ffe35bd01b5a1c73cb812853d5f9c9dfd66e43caa317daa158caa42ac37d2f89",
       "bytes": 11696
+    },
+    "portadas/MAN-17.webp": {
+      "sha256": "0ce7f6bc0d2f0040b324b94e12ef328c2473f89a505884c2b6741346e2341e67",
+      "bytes": 11912
     },
     "portadas/MAN-18.webp": {
       "sha256": "af1faaebe0762fcfd4eab5783e1fd43c974b50340af63a580767dcb4454ca995",
@@ -3006,6 +3348,18 @@
     "portadas/PLC-03.webp": {
       "sha256": "65fc8840278408b37e5a25a6b142897f1b77a5e4b673931a9daed5f157fbb344",
       "bytes": 16646
+    },
+    "portadas/PLC-04.webp": {
+      "sha256": "bee4f27094acbb3f150812f0c0fa84514c6667dcfa0d785ee8bf1277b754a775",
+      "bytes": 18894
+    },
+    "portadas/PLC-06.webp": {
+      "sha256": "a253233aba900d2e6ca35f8f45ad0c2def07a1e2305a7a9b532245fbc9826e13",
+      "bytes": 16372
+    },
+    "portadas/PLC-07.webp": {
+      "sha256": "012ca192a3dfa44da0596d456505b2a0dfca5418b66103f2e7ea3b336ffdefbb",
+      "bytes": 24416
     },
     "portadas/PLC-08.webp": {
       "sha256": "3f5cdc1213eb5dc4fd322bc0f47ff6297430255ee70b42e280f22a20418948c0",
@@ -3039,6 +3393,10 @@
       "sha256": "205bd9057e3e6ccb86a27d1cb8d42d6e6b5f807a7d447e7d310d2e0f81407177",
       "bytes": 17930
     },
+    "portadas/PLC-16.webp": {
+      "sha256": "37b59dec2ec8d11b7823cbd89e2721284c1b287229a14f9dcb62df5cc534d323",
+      "bytes": 14304
+    },
     "portadas/PLC-17.webp": {
       "sha256": "d7f9698ac390eaa3d32338b5100f688f7021a1e5d1a87120b9e64376b4b19ca8",
       "bytes": 14906
@@ -3059,9 +3417,21 @@
       "sha256": "fb8e87e344517325c4d5c832dd130f6931329a82cfccceddac50a01b26b6c77c",
       "bytes": 12564
     },
+    "portadas/PRO-02.webp": {
+      "sha256": "4a06140ede674f87acb03d28b9ba968bb968cfa769812af530c89c47dfb19f5d",
+      "bytes": 15512
+    },
     "portadas/PRO-03.webp": {
       "sha256": "6f5be49af934af373ac7adae682767b3edaa96a03e350201a37cf4b664b08cfd",
       "bytes": 13588
+    },
+    "portadas/PRO-04.webp": {
+      "sha256": "440703f9d4145f6357569432302d085ce51ede8fc79e8edeacd2adb27b7bd467",
+      "bytes": 12474
+    },
+    "portadas/PRO-05.webp": {
+      "sha256": "657f67727b473e78f0901b39eaf961965fac55a4d01e2d62b5c31ca99b05c022",
+      "bytes": 12672
     },
     "portadas/PRO-06.webp": {
       "sha256": "c04819d153cb43dcac89849e22664f1146080a1e30ea3b0529ed6161bfb69764",
@@ -3083,6 +3453,10 @@
       "sha256": "73614210e1d793d30083d38df47a3b8f317f56b9bcd143fe1c11d39ea3ff16b8",
       "bytes": 13720
     },
+    "portadas/PRO-11.webp": {
+      "sha256": "2f655f67255b553850ad5fe71aa5cc149cc462a8f2fdc6ab8371bab2af655f40",
+      "bytes": 11320
+    },
     "portadas/PRO-12.webp": {
       "sha256": "e24bc63944133da65c98aac513fa71221a635df177c7d1e9fdb1a4fa0db1b553",
       "bytes": 8204
@@ -3094,6 +3468,14 @@
     "portadas/PRO-14.webp": {
       "sha256": "95d4cca5e8842594546b1fad2501dd2a440899d17092a94e88671284f0bcc3c7",
       "bytes": 11870
+    },
+    "portadas/PRO-15.webp": {
+      "sha256": "fb23edfdc3931b4020ef4e03ac5c67d6e0c037f07408b153d3a6ce8944ad3e2c",
+      "bytes": 14382
+    },
+    "portadas/PRO-16.webp": {
+      "sha256": "25772761cf30a3057e8ea6e7c0906df71a23a429908a9c4639b8e81c67d087ca",
+      "bytes": 11580
     },
     "portadas/PRO-17.webp": {
       "sha256": "ebdede3cf8b80bc57a29f2e543e86929954ce659744e9fdc38623b9f5c211662",
@@ -3155,6 +3537,10 @@
       "sha256": "429d205f1670d047c3367ca3fb76bc8f3df3cb518be5e11e184f6cd39fc461ef",
       "bytes": 30448
     },
+    "portadas/SEM-15.webp": {
+      "sha256": "946e04ea3462eb3a923f8fcb3d15415f2773d4098b9a118198d9172013b16762",
+      "bytes": 37244
+    },
     "portadas/SEM-16.webp": {
       "sha256": "e1f0c53aadde065fb76ab873f71d557099f5b5292d75e106161dc026d51af576",
       "bytes": 26474
@@ -3183,6 +3569,14 @@
       "sha256": "5a38d7e5f12ec8ac2bf8de1cbaab05391697ceb89f8c0ff8885c6e6586e77da2",
       "bytes": 433
     },
+    "PRO-02/app.js": {
+      "sha256": "83db3edd302abf5d7bbe4b2f4d219bac32680fedb58d1d34df2186feb0909c03",
+      "bytes": 2260653
+    },
+    "PRO-02/index.html": {
+      "sha256": "5cfde6665e12510cc45649f75ecae43b61bcf760f144e7906239612191ee2e7f",
+      "bytes": 423
+    },
     "PRO-03/app.js": {
       "sha256": "68ea5f1b8b8c2befd8dc53fe37ce653f64880890ad83a957ba5140fe04b69c30",
       "bytes": 2234937
@@ -3190,6 +3584,22 @@
     "PRO-03/index.html": {
       "sha256": "f354d119679110446a046f767650951deacc27be648cce078d807d30965f824b",
       "bytes": 419
+    },
+    "PRO-04/app.js": {
+      "sha256": "c151801404ceda2a6a013af961181dc2c1050148131d74cb0148cd1f3d22a0bb",
+      "bytes": 2237900
+    },
+    "PRO-04/index.html": {
+      "sha256": "54f32ecb3f7a40bf22ed16d976a420a2ed51d7627acfc55673b8962c9c46d42b",
+      "bytes": 410
+    },
+    "PRO-05/app.js": {
+      "sha256": "f1f038d2f08bdb1226fca7cce84385901ad73af5ddca91e3c24f81e79e8a3b98",
+      "bytes": 2234694
+    },
+    "PRO-05/index.html": {
+      "sha256": "76e0d3e041e81e2d13ef77ee2584a0495de826201aeb2043164fb5d9eef13119",
+      "bytes": 429
     },
     "PRO-06/app.js": {
       "sha256": "a1c018e0ed5e0d92390b91cc34229e140885e8b12fbb5c6486d3b6d3e620cb54",
@@ -3231,6 +3641,14 @@
       "sha256": "be42ef97906dc79106c718707ba6e6613be5f5429deb72f915d995a0609c6a00",
       "bytes": 435
     },
+    "PRO-11/app.js": {
+      "sha256": "140b4beae026afc85b1853b21caa958b04a96b4579073b99ff1aba62eeb4a10a",
+      "bytes": 2241993
+    },
+    "PRO-11/index.html": {
+      "sha256": "b601d5946cb7f42604af934eaa5a4991072a1895f82bcb2571db94911b6c65e7",
+      "bytes": 431
+    },
     "PRO-12/app.js": {
       "sha256": "597846694809ac169f234803518ed682982fdb28a10fae787bd66bde24b256a2",
       "bytes": 2237383
@@ -3254,6 +3672,22 @@
     "PRO-14/index.html": {
       "sha256": "b39ebdd1da0f7da1c2d0e5bd3471b7aa614ddc76c73531e367f3d188f20a21bc",
       "bytes": 438
+    },
+    "PRO-15/app.js": {
+      "sha256": "c60081bbec821b8940b00121bdb9768884157a149b1ee2541f4a794dcc9b905b",
+      "bytes": 2241987
+    },
+    "PRO-15/index.html": {
+      "sha256": "93f1cd18f2c28d100d2b635a8301b63ca47b2f5b138df996dee9e9c9e516a35a",
+      "bytes": 442
+    },
+    "PRO-16/app.js": {
+      "sha256": "28f42cd02d6f693e32e1d925f2308fa9051c77cf3f5c97a995ed02c7626211ac",
+      "bytes": 2234405
+    },
+    "PRO-16/index.html": {
+      "sha256": "7e510fb9c0b790612beecddeca000ecfae974da92265312743e7a77042d14149",
+      "bytes": 413
     },
     "PRO-17/app.js": {
       "sha256": "a718e2e0a277ff407106ca8af7616dc4659f1a3c73e05312bc38e7af0c603ee7",
@@ -3374,6 +3808,14 @@
     "SEM-14/index.html": {
       "sha256": "5bf922d597aaa4c2ceacf9ea79fdee833f29e98bc251622e29735a32d9a561a2",
       "bytes": 449
+    },
+    "SEM-15/app.js": {
+      "sha256": "31f785d72cc1c053ea3b59c56e4411f5411827651a44fbbcd9e11c24bc9fb5fc",
+      "bytes": 2293344
+    },
+    "SEM-15/index.html": {
+      "sha256": "6430592f7e76264b6bc700acd39b86b3f9a681f8d0af041a34077f9249192d75",
+      "bytes": 427
     },
     "SEM-16/app.js": {
       "sha256": "f934bd3ac79d1dd6c5f220610b37c45f091c3cfec86cafa957f82bd58550a562",
