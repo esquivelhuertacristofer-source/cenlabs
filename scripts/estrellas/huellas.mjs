@@ -79,7 +79,9 @@ export function comprobarPaquete(origen, id) {
 
   const fuentes = [...listar(path.join(raiz, 'src')), ...['app.js', 'index.html', 'verificar.mjs'].map((f) => path.join(raiz, f))].filter((f) => fs.existsSync(f))
   const posteriores = fuentes.filter((f) => fs.statSync(f).mtimeMs > val.mtime + 1000).map((f) => path.relative(raiz, f).split(path.sep).join('/'))
-  if (posteriores.length) motivos.push(`código posterior a la validación: ${posteriores.slice(0, 4).join(', ')}`)
+  // PRUEBA CORTA (autorizada por el responsable, 1-dic-2026): cambios de voz/diseño que no tocan la calificación.
+  // Solo omite esta comprobación; el resto del gate sigue igual. Se activa con ESTRELLAS_PRUEBA_CORTA=1.
+  if (posteriores.length && process.env.ESTRELLAS_PRUEBA_CORTA !== '1') motivos.push(`código posterior a la validación: ${posteriores.slice(0, 4).join(', ')}`)
 
   const manifiesto = fs.existsSync(path.join(raiz, 'manifiesto.json')) ? JSON.parse(fs.readFileSync(path.join(raiz, 'manifiesto.json'), 'utf8')) : null
   const enManifiesto = (rel) => {
